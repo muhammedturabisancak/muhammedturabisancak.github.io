@@ -17,7 +17,7 @@ Bir oturumda en fazla 1–2 aşama yap. Her aşama sonunda: ekran görüntüleri
 | 8 | İngilizce sayfalar `/en/…` | bitti (commit atıldı) |
 | 9 | Hareketler (K-15) + canlı saat/vakit (adhan-js) | bitti (commit atıldı, c9b9ce3) |
 | 10 | Son kontrol: erişilebilirlik, performans, meta/OG, `hreflang`, kırık bağlantı; kullanıcıyla canlıya çıkış | bitti (PR #8, #9 `main`'de, site canlıda) |
-| 11 | İlim Kervanı: tanıtım, gizlilik, destek (TR + EN) ve site geneli (K-40…K-46) | bitti (PR #10, 4 Kasım'da `main`'de, canlıda); 13 Aralık'ta gizlilik ve destek metinleri uygulamanın son hâline göre güncellendi (Firebase, Meta + ATT, RevenueCat, adres ilimkervani.app@gmail.com) |
+| 11 | İlim Kervanı: tanıtım, gizlilik, destek (TR + EN) ve site geneli (K-40…K-46) | bitti (PR #10, 4 Kasım'da `main`'de, canlıda); 13 Aralık'ta gizlilik ve destek metinleri uygulamanın son hâline göre güncellendi (Firebase, Meta + ATT, RevenueCat, adres ilimkervani.app@gmail.com); 14 Aralık'ta gizlilikte takip izni 3. oyunda (D-143), joker paketleri (D-154), reklam derecesi PG ve kapalı kategoriler (D-155), "Reklam gizlilik seçenekleri" satırı (D-151) |
 | 12 | Levh App Store'da: resmî Apple rozeti, `/now/` kaydı (K-47) | bitti (PR #11, 20 Kasım'da canlıda; takılı Pages yayını yeniden başlatıldı) |
 | 13 | Levh v1.1.0 gizlilik: gizlilik (12 bölüm), destek (7 soru), tanıtım gizlilik kartları — Firebase + Meta | bitti (d5e35e0 doğrudan `main`'e push edildi, canlıda); 07 ve 11'e ek düzeltme commit bekliyor |
 
@@ -147,4 +147,4 @@ Sık sorulanlar:
 - **Saat ve İlkeler kutularının Figma'dan silinmesi (K-27, K-28):** S01 ve S04 ekranlarında, 22:143 ve 22:130 bileşenlerinde duruyor. Önerilen ana sayfa satırları 01_Foundations › 117:3397'de; kullanıcı onayı bekleniyor.
 - Figma'da Icon/github, Icon/linkedin (K-30) eski çizgi hâlinde; S06 ekranları mail formundan önceki hâlde (K-31/K-32).
 - Hakkımda metni kesin (K-28); "çalıştım" kipi kullanıcının yazdığı gibi (istenirse "çalışıyorum").
-- **İlim Kervanı gizlilik metni:** 13 Aralık 2026'da uygulamanın kodu ve kararlarıyla (D-142, D-143) karşılaştırılarak yeniden yazıldı. Açık: mesaj formu (`/contact/`) hâlâ kişisel adrese gidiyor; yaş sınırı (13+) uygulamadaki karar netleşince teyit edilecek; tanıtım sayfası (`/ilim-kervani/`) metni ayrıca kontrol edilecek.
+- **İlim Kervanı gizlilik metni:** 13 Aralık 2026'da uygulamanın kodu ve kararlarıyla (D-142, D-143) karşılaştırılarak yeniden yazıldı; 14 Aralık 2026'da D-143, D-151, D-154 ve D-155'e göre dört cümle güncellendi (TR + EN). Açık: mesaj formu (`/contact/`) hâlâ kişisel adrese gidiyor; yaş sınırı (13+) uygulamadaki karar netleşince teyit edilecek; tanıtım sayfası (`/ilim-kervani/`) metni ayrıca kontrol edilecek.
